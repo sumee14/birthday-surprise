@@ -1,0 +1,170 @@
+.letters-section {
+  min-height: 100vh;
+  padding: 80px 30px;
+
+  background:
+    radial-gradient(circle at top, #512237, #170a13 75%);
+
+  color: #fff4f5;
+  text-align: center;
+}
+
+.letters-header {
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.subtitle {
+  color: #e9a8bb;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.letters-header h1 {
+  font-size: clamp(35px, 5vw, 60px);
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: #d6b9c6;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Grid */
+
+.letters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  max-width: 1000px;
+  margin: auto;
+
+  gap: 25px;
+}
+
+/* Cards */
+
+.letter-card {
+  padding: 30px 20px;
+
+  background: #fff0f3;
+  color: #54243a;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px #00000035;
+
+  transition: transform 0.3s ease;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.letter-card:hover {
+  transform: translateY(-7px);
+}
+
+.envelope {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.letter-card h2 {
+  font-size: 21px;
+  font-weight: normal;
+  min-height: 55px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 15px;
+}
+
+.letter-card button,
+.final-button {
+  padding: 12px 25px;
+
+  border: 1px solid #d66a8c;
+  border-radius: 30px;
+
+  background: #a83258;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.letter-card button:hover,
+.final-button:hover {
+  background: #d44e78;
+  transform: scale(1.05);
+}
+
+/* Letter reveal */
+
+.letter-message {
+  margin-top: 20px;
+  padding: 20px;
+
+  background: #ffe1e9;
+  border-radius: 12px;
+
+  animation: letterReveal 0.4s ease;
+}
+
+.letter-message p {
+  color: #694154;
+
+  font-size: 15px;
+  line-height: 1.8;
+
+  text-align: left;
+}
+
+/* Footer */
+
+.letters-footer {
+  margin-top: 60px;
+}
+
+.letters-footer p {
+  color: #e3c3d0;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+/* Animation */
+
+@keyframes letterReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+  .letters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .letters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .letters-section {
+    padding: 60px 20px;
+  }
+}

@@ -1,0 +1,75 @@
+<section class="reasons-section">
+
+  <div class="reasons-header">
+
+    <p class="subtitle">A LITTLE CONFESSION</p>
+
+    <h1>Reasons I Love You ❤️</h1>
+
+    <p class="intro">
+      There are countless reasons, but here are a few.
+      Click each card to discover one.
+    </p>
+
+  </div>
+
+  <div class="counter">
+    {{ revealedCount }} / {{ reasons.length }} reasons discovered
+  </div>
+
+  <div class="reasons-grid">
+
+    @for (reason of reasons; track reason.id; let i = $index) {
+
+        <div
+          class="reason-card"
+        [style.background-image]="'linear-gradient(rgba(255,240,245,0.75), rgba(255,240,245,0.75)), url(' + reasonImages[$index] + ')'"
+        [class.revealed]="revealedReasons[i]"
+        (click)="revealReason(i)"
+      >
+
+        @if (!revealedReasons[i]) {
+
+          <div class="card-front">
+
+            <span class="card-heart">♥</span>
+
+            <h2>Reason {{ i + 1 }}</h2>
+
+            <p>Tap to discover</p>
+
+          </div>
+
+        } @else {
+
+          <div class="card-back">
+
+            <span class="card-heart">💗</span>
+
+            <h2>{{ reason.title }}</h2>
+
+            <p>{{ reason.message }}</p>
+
+          </div>
+
+        }
+
+      </div>
+
+    }
+
+  </div>
+
+  <div class="reasons-footer">
+
+    <p>
+      And these are just a few of the reasons...
+    </p>
+
+    <button (click)="continueNext()">
+      One more surprise awaits you 💌
+    </button>
+
+  </div>
+
+</section>

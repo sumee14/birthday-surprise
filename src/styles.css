@@ -1,1 +1,148 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
+
+:root {
+  --primary-color: #e75480;
+  --secondary-color: #ffb6c1;
+  --background-color: #fff0f5;
+  --text-color: #4a2635;
+  --card-background: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Dancing Script', cursive;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+}
+.floating-hearts {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating-hearts span {
+  position: absolute;
+  bottom: -50px;
+  color: rgba(231, 84, 128, 0.35);
+  font-size: 24px;
+  animation: floatUp 10s linear infinite;
+}
+
+/* Different horizontal positions and timings */
+
+.floating-hearts span:nth-child(1) {
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+  left: 25%;
+  animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(3) {
+  left: 40%;
+  animation-delay: 4s;
+}
+
+.floating-hearts span:nth-child(4) {
+  left: 55%;
+  animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(5) {
+  left: 70%;
+  animation-delay: 3s;
+}
+
+.floating-hearts span:nth-child(6) {
+  left: 85%;
+  animation-delay: 5s;
+}
+
+.floating-hearts span:nth-child(7) {
+  left: 95%;
+  animation-delay: 6s;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+app-root > *:not(.floating-hearts) {
+  position: relative;
+  z-index: 1;
+}
+.music-button {
+  position: fixed !important;
+  right: 24px !important;
+  bottom: 24px !important;
+
+  z-index: 99999 !important;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: auto;
+  height: 48px;
+  padding: 0 20px;
+
+  background: #e75480 !important;
+  color: #ffffff !important;
+
+  border: none !important;
+  border-radius: 50px !important;
+  outline: none;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  box-shadow: 0 5px 18px rgba(231, 84, 128, 0.3);
+}
+
+.music-button:hover {
+  background: #d83f70 !important;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .music-button {
+    right: 15px !important;
+    bottom: 15px !important;
+    height: 44px;
+    padding: 0 15px;
+    font-size: 12px;
+  }
+}

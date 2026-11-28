@@ -1,0 +1,212 @@
+/* Remove default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main birthday screen */
+.birthday-screen {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #3b1728 0%,
+      #1b0b15 55%,
+      #09050a 100%
+    );
+
+  color: #fff5f5;
+  font-family: Georgia, serif;
+
+  padding: 25px;
+}
+
+/* Heart */
+.heart {
+  font-size: 75px;
+  color: #ff668e;
+
+  animation: heartbeat 1.5s infinite;
+
+  margin-bottom: 25px;
+
+  text-shadow: 0 0 25px #ff668e;
+}
+
+/* Small subtitle */
+.subtitle {
+  font-size: 12px;
+  letter-spacing: 5px;
+
+  color: #e8a6b9;
+
+  margin-bottom: 20px;
+}
+
+/* Main heading */
+h1 {
+  font-size: clamp(35px, 6vw, 65px);
+
+  font-weight: normal;
+
+  margin-bottom: 25px;
+
+  color: #ffe1e9;
+}
+
+/* Message */
+.message {
+  font-size: 18px;
+  line-height: 1.8;
+
+  color: #d9c2cb;
+
+  margin-bottom: 35px;
+}
+
+/* Button */
+button {
+  padding: 15px 32px;
+
+  border: 1px solid #ff8ba9;
+  border-radius: 50px;
+
+  background: #a83258;
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: #d44e78;
+
+  transform: scale(1.07);
+
+  box-shadow: 0 0 25px #ff668e66;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 25px;
+
+  color: #a58b97;
+
+  font-size: 13px;
+}
+
+/* Heart animation */
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+
+  25% {
+    transform: scale(1.15);
+  }
+
+  40% {
+    transform: scale(1);
+  }
+
+  60% {
+    transform: scale(1.12);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .subtitle {
+    letter-spacing: 3px;
+  }
+
+  .message {
+    font-size: 16px;
+  }
+
+  button {
+    padding: 13px 25px;
+  }
+}
+/* Opening screen animation */
+.opening-screen {
+  animation: fadeIn 1.2s ease;
+}
+
+/* Birthday screen */
+.birthday-page {
+  background:
+    radial-gradient(
+      circle at center,
+      #562338 0%,
+      #27101d 55%,
+      #09050a 100%
+    );
+}
+
+/* Birthday content */
+.birthday-content {
+  animation: revealBirthday 1.2s ease;
+  max-width: 800px;
+}
+
+/* Birthday cake */
+.birthday-cake {
+  font-size: 75px;
+  margin: 20px 0;
+
+  animation: floatCake 3s ease-in-out infinite;
+}
+
+/* Screen fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Reveal animation */
+@keyframes revealBirthday {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating cake */
+@keyframes floatCake {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}

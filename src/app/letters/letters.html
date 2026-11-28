@@ -1,0 +1,55 @@
+<section class="letters-section">
+
+  <header class="letters-header">
+    <p class="subtitle">WORDS FROM MY HEART</p>
+
+    <h1>Open When... 💌</h1>
+
+    <p class="intro">
+      For every mood, every moment, and every day.
+      There is a little piece of my heart waiting for you.
+    </p>
+  </header>
+
+  <div class="letters-grid">
+
+    @for (letter of letters; track letter.id) {
+
+      <article
+        class="letter-card"
+        [style.background-image]="'linear-gradient(rgba(255,240,245,0.72), rgba(255,240,245,0.72)), url(' + letterImages[$index] + ')'"
+    >
+
+        <div class="envelope">💌</div>
+
+        <h2>{{ letter.title }}</h2>
+
+        <button (click)="toggleLetter(letter.id)">
+          {{ openedLetterId === letter.id ? 'Close letter' : 'Open letter' }}
+        </button>
+
+        @if (openedLetterId === letter.id) {
+
+          <div class="letter-message">
+            <p>{{ letter.message }}</p>
+          </div>
+
+        }
+
+      </article>
+
+    }
+
+  </div>
+
+  <footer class="letters-footer">
+
+    <p>Keep these letters close, whenever you need them. ❤️</p>
+
+    <button class="final-button" (click)="finishLetters()">
+      Read my final letter 💗
+    </button>
+
+  </footer>
+
+</section>

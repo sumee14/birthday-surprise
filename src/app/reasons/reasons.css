@@ -1,0 +1,182 @@
+.reasons-section {
+  min-height: 100vh;
+  padding: 80px 30px;
+
+  background:
+    radial-gradient(circle at top, #512237, #170a13 75%);
+
+  color: #fff4f5;
+  text-align: center;
+}
+
+.reasons-header {
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.subtitle {
+  color: #e9a8bb;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.reasons-header h1 {
+  font-size: clamp(35px, 5vw, 58px);
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: #d6b9c6;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.counter {
+  color: #ffb5ca;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+/* Card grid */
+
+.reasons-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  max-width: 1000px;
+  margin: auto;
+
+  gap: 25px;
+}
+
+/* Individual card */
+
+.reason-card {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 250px;
+  padding: 25px;
+  box-sizing: border-box;
+
+  position: relative;
+  overflow: hidden;
+
+  border-radius: 18px;
+  transition: transform 0.3s ease;
+}
+
+.reason-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Hidden card */
+
+.card-front {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-front h2 {
+  font-size: 23px;
+}
+
+.card-front p {
+  color: #9e7182;
+  font-size: 14px;
+}
+
+/* Revealed card */
+
+.card-back {
+  animation: reveal 0.5s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-back h2 {
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.card-back p {
+  color: #81576a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.card-heart {
+  font-size: 35px;
+  color: #d94d78;
+}
+
+/* Footer */
+
+.reasons-footer {
+  margin-top: 65px;
+}
+
+.reasons-footer p {
+  color: #e3c3d0;
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+
+.reasons-footer button {
+  padding: 15px 30px;
+
+  border: 1px solid #ff8ba9;
+  border-radius: 50px;
+
+  background: #a83258;
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.reasons-footer button:hover {
+  background: #d44e78;
+  transform: scale(1.05);
+}
+
+/* Reveal animation */
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 750px) {
+  .reasons-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reasons-section {
+    padding: 60px 20px;
+  }
+}

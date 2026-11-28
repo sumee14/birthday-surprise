@@ -1,0 +1,100 @@
+<section class="finale-section">
+
+  <div class="finale-content">
+
+    <p class="subtitle">AND FINALLY...</p>
+
+    <div class="final-heart">♥</div>
+
+    <h1>One Last Thing...</h1>
+
+    <p class="intro">
+      There is something I want you to read.
+      Something I may not always know how to say.
+    </p>
+
+    @if (!letterOpened) {
+
+      <div class="sealed-letter">
+        <div class="envelope-icon">💌</div>
+
+        <h2>A letter for you</h2>
+
+        <p>Written with love, meant only for you.</p>
+
+        <button (click)="openLetter()">
+          Open My Heart ❤️
+        </button>
+      </div>
+
+    } @else {
+
+      <div class="love-letter">
+        <div class="letter-watermark"></div>
+        <div class="letter-content">
+        <h2>To My Favourite Person,</h2>
+
+        <p>
+          Happy Birthday, my love.
+        </p>
+
+        <p>
+          I don't know if words will ever be enough to explain
+          how much you mean to me. But today, I want to try.
+        </p>
+
+        <p>
+          You have become such a beautiful part of my life.
+          The little conversations, the laughter, the silly moments,
+          the memories we make, and even the days when things
+          aren't perfect — all of them mean more to me than I can explain.
+        </p>
+
+        <p>
+          I hope this new year of your life brings you happiness,
+          peace, beautiful opportunities, and everything your heart
+          has been wishing for.
+        </p>
+
+        <p>
+          And whenever life gets difficult, I hope you remember
+          that you are precious, you are worthy of love,
+          and you never have to face everything alone.
+        </p>
+
+        <p>
+          Thank you for being you. Thank you for being a part
+          of my life. And thank you for giving me so many reasons
+          to smile.
+        </p>
+
+        <p class="signature">
+          I love you, endlessly. ❤️
+          <br>
+          Happy Birthday, my love.
+        </p>
+        </div>
+      </div>
+
+      <div class="ending">
+
+        <div class="final-heart">♥</div>
+
+        <h2>Here's to you, and to us. ✨</h2>
+
+        <p>Today, tomorrow, and all the beautiful days ahead.</p>
+        <div class="ending-sparkles">
+            <span>✦</span>
+            <span>✧</span>
+            <span>✨</span>
+            <span>✦</span>
+            <span>✧</span>
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>
